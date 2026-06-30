@@ -1,0 +1,8 @@
+# Sentinel AI v2 — Requirements
+# Install with: pip install -r requirements.txt
+
+pyperclip           # clipboard read/write
+pywin32             # Windows active window detection (win32gui)
+pandas              # data handling
+scikit-learn        # LogisticRegression classifier
+sentence-transformers  # SentenceTransformer embeddings (uses cached model)
